@@ -16,11 +16,10 @@ Here you will find battle-tested KQL hunting queries, analytic rules, and Python
 
 ---
 
-## 🔍 Latest Detections & Hunting Packs
+## 🔍 Detections & Hunting Queries
 
-| Date | Category | Name / CVE | Description | Link |
-| :--- | :--- | :--- | :--- | :--- |
-| 2026-12-10 | Vulnerability Hunting | **CVE-2026-142748 (NemesIIS)** | KQL queries to detect `w3wp.exe` child/grandchild anomalies, baseline deviations, and `vbc.exe` web shell compilation. | [View Pack](./Hunting-Queries/Vulnerability-Hunting/CVE-2026-142748-NemesIIS) |
+<!-- KQL_TABLE_START -->
+<!-- KQL_TABLE_END -->
 
 ---
 
